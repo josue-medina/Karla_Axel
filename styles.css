@@ -307,6 +307,26 @@ body::after {
     margin: 0 auto;
 }
 
+.maps-button {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 0.8rem 2rem;
+    background-color: transparent;
+    border: 1px solid var(--sage);
+    color: var(--sage);
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 0.75rem;
+    letter-spacing: 0.15rem;
+    transition: all 0.3s ease;
+    border-radius: 2px;
+}
+
+.maps-button:hover {
+    background-color: var(--sage);
+    color: white;
+}
+
 /* Info Sections (Dress Code & Gifts) */
 .info-section {
     margin-top: 2rem;
